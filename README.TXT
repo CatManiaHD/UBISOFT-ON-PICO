@@ -1,0 +1,1 @@
+in secrets put your 2.5gz wifi name and password and it will connect if you have a pico 2w if not unlucky broke ass
